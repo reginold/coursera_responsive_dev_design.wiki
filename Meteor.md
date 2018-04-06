@@ -5,3 +5,4 @@
   - `meteor add barbatus:stars-rating`
 # week3
 - 
+ - ```meteor add accounts-ui accounts-password``` 
